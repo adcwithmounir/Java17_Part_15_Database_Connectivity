@@ -37,7 +37,7 @@ All examples are built around the same **streaming-platform project** as the res
 
 | # | Folder | Video topic | What you'll learn | Status |
 |:-:|---|---|---|:-:|
-| 1 | `Part_15_1_Database_Connectivity` | **Where your app keeps its data** | Tables, rows, primary and compound keys, `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `WHERE` | 🔜 |
+| 1 | `Part_15_1_Database_Connectivity` | **Where your app keeps its data** | Tables, rows, primary and compound keys, `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `WHERE` | ✅ |
 | 2 | `Part_15_2_Database_Connectivity` | **Five interfaces between Java and your data** | `Driver`, `Connection`, `PreparedStatement`, `CallableStatement`, `ResultSet` and the driver JAR | 🔜 |
 | 3 | `Part_15_3_Database_Connectivity` | **Opening the door to your database** | The JDBC URL, `DriverManager.getConnection`, users and passwords, "No suitable driver found" | 🔜 |
 | 4 | `Part_15_4_Database_Connectivity` | **Sending SQL safely to the database** | `PreparedStatement`, bind variables, SQL injection, `executeUpdate`, `executeQuery`, `execute` | 🔜 |
