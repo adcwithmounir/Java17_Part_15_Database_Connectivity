@@ -43,7 +43,7 @@ All examples are built around the same **streaming-platform project** as the res
 | 4 | `Part_15_4_Database_Connectivity` | **Sending SQL safely to the database** | `PreparedStatement`, bind variables, SQL injection, `executeUpdate`, `executeQuery`, `execute` | ✅ |
 | 5 | `Part_15_5_Database_Connectivity` | **Reading query results row by row** | `ResultSet`, `next()`, columns by name or number, `NULL`, `wasNull`, rows to records | ✅ |
 | 6 | `Part_15_6_Database_Connectivity` | **Running code that lives in the database** | `CallableStatement`, `prepareCall`, `IN`, `OUT` and `INOUT` parameters, `ResultSet` options | ✅ |
-| 7 | `Part_15_7_Database_Connectivity` | **Save everything or nothing** | `setAutoCommit`, `commit`, `rollback`, `Savepoint` | 🔜 |
+| 7 | `Part_15_7_Database_Connectivity` | **Save everything or nothing** | `setAutoCommit`, `commit`, `rollback`, `Savepoint` | ✅ |
 | 8 | `Part_15_8_Database_Connectivity` | **Leaving the database cleanly** | Resource leaks, closing order, `getMessage`, `getSQLState`, `getErrorCode` | 🔜 |
 | 9 | NO LABS (see the video) | **Chapter Review & Practice Questions** | Summary, exam essentials and OCP-style practice questions | 🔜 |
 
